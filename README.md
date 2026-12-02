@@ -4,7 +4,7 @@ A production-grade, enterprise-styled full-stack database application built for 
 
 ---
 
-## 🌟 Key Features & Academic Modules
+##  Key Features & Academic Modules
 
 ### 1. Relational Entity Management (CRUD on 9 Tables)
 Full management interfaces for all normalized tables:
